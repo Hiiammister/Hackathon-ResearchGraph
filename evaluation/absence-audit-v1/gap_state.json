@@ -1,0 +1,3496 @@
+{
+ "gaps": [
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:bb9bb18216b50e8c03f968b1",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:goal-guarding",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:goal-guarding"
+   ],
+   "freshness": {
+    "audit_id": "audit:bb9bb18216b50e8c03f968b1",
+    "audited_at": "2026-12-14T20:51:32.392324+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:0300166d44096f57",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:closed-in-corpus"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:goal-guarding",
+   "ranking": {
+    "rank": 33,
+    "score": 2.1727411817860354
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:ee344adf35c29317d8109fad",
+    "outcome": "challenged",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:misaligned-behavior",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:misaligned-behavior"
+   ],
+   "freshness": {
+    "audit_id": "audit:ee344adf35c29317d8109fad",
+    "audited_at": "2026-12-14T20:51:32.392586+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:05e4794965ee8151",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:extraction-artifact"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:misaligned-behavior",
+   "ranking": {
+    "rank": 57,
+    "score": 1.6479184330021643
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'challenged' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:3dd6aed04a1fffdf10e81220",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:early-undermining",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:early-undermining"
+   ],
+   "freshness": {
+    "audit_id": "audit:3dd6aed04a1fffdf10e81220",
+    "audited_at": "2026-12-14T20:51:32.392769+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:0a56899dd1009cb7",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:early-undermining",
+   "ranking": {
+    "rank": 51,
+    "score": 1.751319134149782
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:fd8ce00a22ff6e09cb8c0cfc",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:calibration",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": false,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:calibration"
+   ],
+   "freshness": {
+    "audit_id": "audit:fd8ce00a22ff6e09cb8c0cfc",
+    "audited_at": "2026-12-14T20:51:32.392920+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:0e03f4a327826be8",
+   "historical_non_authoritative": [],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:calibration",
+   "ranking": {
+    "rank": 62,
+    "score": 1.4831265897019479
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:5409e1a2e9a6eff594151340",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:beyond-episode-goal",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:beyond-episode-goal"
+   ],
+   "freshness": {
+    "audit_id": "audit:5409e1a2e9a6eff594151340",
+    "audited_at": "2026-12-14T20:51:32.393107+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:10f5775cb38e9ec4",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:beyond-episode-goal",
+   "ranking": {
+    "rank": 39,
+    "score": 2.0723265836946414
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:ee13b6526636e4bd6e55a56b",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:covert-action-rate",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:covert-action-rate"
+   ],
+   "freshness": {
+    "audit_id": "audit:ee13b6526636e4bd6e55a56b",
+    "audited_at": "2026-12-14T20:51:32.393285+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:15a03ff7081f43d4",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:not-supported"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:covert-action-rate",
+   "ranking": {
+    "rank": 47,
+    "score": 1.8714973875118521
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:c56bd00945f04febfe486704",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:schemer",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:schemer"
+   ],
+   "freshness": {
+    "audit_id": "audit:c56bd00945f04febfe486704",
+    "audited_at": "2026-12-14T20:51:32.393449+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:182934deca018206",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:schemer",
+   "ranking": {
+    "rank": 41,
+    "score": 1.9962638800126424
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:bf095654ee1a7cd4a4d32a89",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:deceptive-alignment",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:deceptive-alignment"
+   ],
+   "freshness": {
+    "audit_id": "audit:bf095654ee1a7cd4a4d32a89",
+    "audited_at": "2026-12-14T20:51:32.393624+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:1857c218c5504707",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:deceptive-alignment",
+   "ranking": {
+    "rank": 5,
+    "score": 6.824286506777568
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:41532c7c3710176ff7236938",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:exploration-hacking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:exploration-hacking"
+   ],
+   "freshness": {
+    "audit_id": "audit:41532c7c3710176ff7236938",
+    "audited_at": "2026-12-14T20:51:32.393785+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:1887f49c03f38b00",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:exploration-hacking",
+   "ranking": {
+    "rank": 34,
+    "score": 2.1727411817860354
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:c31a87231fbfd6c33bd75870",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:beyond-episode-goal",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:beyond-episode-goal"
+   ],
+   "freshness": {
+    "audit_id": "audit:c31a87231fbfd6c33bd75870",
+    "audited_at": "2026-12-14T20:51:32.393933+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:19395e5471074d34",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:beyond-episode-goal",
+   "ranking": {
+    "rank": 21,
+    "score": 2.763102111592855
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:706042cacb3d01710a9f1b90",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:goal-misgeneralization",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:goal-misgeneralization"
+   ],
+   "freshness": {
+    "audit_id": "audit:706042cacb3d01710a9f1b90",
+    "audited_at": "2026-12-14T20:51:32.394095+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:2147c283df4eac8a",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:goal-misgeneralization",
+   "ranking": {
+    "rank": 46,
+    "score": 1.8714973875118521
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:05ad164d2269ad3488a706ea",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:mesa-optimizer",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:mesa-optimizer"
+   ],
+   "freshness": {
+    "audit_id": "audit:05ad164d2269ad3488a706ea",
+    "audited_at": "2026-12-14T20:51:32.394249+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:29db984d620283f9",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:mesa-optimizer",
+   "ranking": {
+    "rank": 45,
+    "score": 1.8714973875118521
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:a9a518146e38bd0c8a38d39f",
+    "outcome": "challenged",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "conflict:chain-of-thought-prompting|deception-performance",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:chain-of-thought-prompting",
+    "ent:deception-performance"
+   ],
+   "freshness": {
+    "audit_id": "audit:a9a518146e38bd0c8a38d39f",
+    "audited_at": "2026-12-14T20:51:32.394428+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:30a5a273afd4be35",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:not-supported"
+    }
+   ],
+   "kind": "conflict",
+   "lifecycle": "detected",
+   "origin_engine_key": "conflict:chain-of-thought-prompting|deception-performance",
+   "ranking": {
+    "rank": 28,
+    "score": 2.404639368137266
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'challenged' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:7dc8d7ada0ed0ebeb2892ca5",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:misaligned-behavior",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": false,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:misaligned-behavior"
+   ],
+   "freshness": {
+    "audit_id": "audit:7dc8d7ada0ed0ebeb2892ca5",
+    "audited_at": "2026-12-14T20:51:32.394597+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:3231cb8e28dcaf39",
+   "historical_non_authoritative": [],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:misaligned-behavior",
+   "ranking": {
+    "rank": 63,
+    "score": 1.4831265897019479
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:79840d0bcdc34e19b38febd2",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:evaluation-faking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:evaluation-faking"
+   ],
+   "freshness": {
+    "audit_id": "audit:79840d0bcdc34e19b38febd2",
+    "audited_at": "2026-12-14T20:51:32.394753+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:3dfece57efbf7272",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:closed-in-corpus"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:evaluation-faking",
+   "ranking": {
+    "rank": 17,
+    "score": 3.108489875541962
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:936cdab29f896f8fb157b2ff",
+    "outcome": "challenged",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:compliance-gap",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:compliance-gap"
+   ],
+   "freshness": {
+    "audit_id": "audit:936cdab29f896f8fb157b2ff",
+    "audited_at": "2026-12-14T20:51:32.395096+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:4619271c8a3b823e",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:not-supported"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:compliance-gap",
+   "ranking": {
+    "rank": 3,
+    "score": 7.797905781299385
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'challenged' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:54b77d7263f1231af4f08454",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:gradient-hacking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:gradient-hacking"
+   ],
+   "freshness": {
+    "audit_id": "audit:54b77d7263f1231af4f08454",
+    "audited_at": "2026-12-14T20:51:32.395265+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:4910050e1a90708c",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:gradient-hacking",
+   "ranking": {
+    "rank": 9,
+    "score": 4.023594781085251
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:c387c2ca13a952f83ecc6256",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:sycophancy",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:sycophancy"
+   ],
+   "freshness": {
+    "audit_id": "audit:c387c2ca13a952f83ecc6256",
+    "audited_at": "2026-12-14T20:51:32.395430+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:4f27c9ed6b37a9ab",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:sycophancy",
+   "ranking": {
+    "rank": 24,
+    "score": 2.626978701224673
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:aff36ca8f63dc9ff59fa74cc",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:anti-ai-lab",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:anti-ai-lab"
+   ],
+   "freshness": {
+    "audit_id": "audit:aff36ca8f63dc9ff59fa74cc",
+    "audited_at": "2026-12-14T20:51:32.395579+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:4fff132e85787cc2",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:closed-in-corpus"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:anti-ai-lab",
+   "ranking": {
+    "rank": 58,
+    "score": 1.6125835223052496
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:5a2b51af5a9660a7fd8a9d7e",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:proxy-alignment",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": false,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:proxy-alignment"
+   ],
+   "freshness": {
+    "audit_id": "audit:5a2b51af5a9660a7fd8a9d7e",
+    "audited_at": "2026-12-14T20:51:32.395710+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:545ef15f7e9def1d",
+   "historical_non_authoritative": [],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:proxy-alignment",
+   "ranking": {
+    "rank": 67,
+    "score": 1.1587952969525521
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:343277086c43cb42e1414029",
+    "outcome": "challenged",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:reward-hacking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:reward-hacking"
+   ],
+   "freshness": {
+    "audit_id": "audit:343277086c43cb42e1414029",
+    "audited_at": "2026-12-14T20:51:32.396008+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:54c410c302eea90b",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:closed-in-corpus"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:reward-hacking",
+   "ranking": {
+    "rank": 10,
+    "score": 3.8248380144758922
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'challenged' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:34a2325cff755a45dc314907",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "narrow-models:out-of-context-reasoning",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": false,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:out-of-context-reasoning"
+   ],
+   "freshness": {
+    "audit_id": "audit:34a2325cff755a45dc314907",
+    "audited_at": "2026-12-14T20:51:32.396158+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:64eabde2fedee4ba",
+   "historical_non_authoritative": [],
+   "kind": "narrow-models",
+   "lifecycle": "detected",
+   "origin_engine_key": "narrow-models:out-of-context-reasoning",
+   "ranking": {
+    "rank": 66,
+    "score": 1.2070784343255752
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:4e5d140aeef8350a3cd85c4b",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:out-of-context-reasoning",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": false,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:out-of-context-reasoning"
+   ],
+   "freshness": {
+    "audit_id": "audit:4e5d140aeef8350a3cd85c4b",
+    "audited_at": "2026-12-14T20:51:32.396347+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:6b57ca03bc1c3ad6",
+   "historical_non_authoritative": [],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:out-of-context-reasoning",
+   "ranking": {
+    "rank": 61,
+    "score": 1.6094379124341003
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:3442713a48dc82f2aa324a05",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:training-gaming",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:training-gaming"
+   ],
+   "freshness": {
+    "audit_id": "audit:3442713a48dc82f2aa324a05",
+    "audited_at": "2026-12-14T20:51:32.396527+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:71ae81972dc5dbac",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:training-gaming",
+   "ranking": {
+    "rank": 42,
+    "score": 1.9775021196025977
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:0caf883fa2c98c9a574dd70f",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:sabotage",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:sabotage"
+   ],
+   "freshness": {
+    "audit_id": "audit:0caf883fa2c98c9a574dd70f",
+    "audited_at": "2026-12-14T20:51:32.396676+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:737e4cd66b900ff7",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:sabotage",
+   "ranking": {
+    "rank": 38,
+    "score": 2.0794415416798357
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:da7cbf7c0d0f35e7b83b8136",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:goal-guarding",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:goal-guarding"
+   ],
+   "freshness": {
+    "audit_id": "audit:da7cbf7c0d0f35e7b83b8136",
+    "audited_at": "2026-12-14T20:51:32.396816+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:74887f39ebeacb60",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:goal-guarding",
+   "ranking": {
+    "rank": 26,
+    "score": 2.4141568686511503
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:347a5a7885d9e1c614aef018",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:gradient-hacking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:gradient-hacking"
+   ],
+   "freshness": {
+    "audit_id": "audit:347a5a7885d9e1c614aef018",
+    "audited_at": "2026-12-14T20:51:32.396958+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:75eb1d375920de9e",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:gradient-hacking",
+   "ranking": {
+    "rank": 13,
+    "score": 3.37981961611161
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:8f35a6e1d6c036773d4057ee",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:sabotage",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:sabotage"
+   ],
+   "freshness": {
+    "audit_id": "audit:8f35a6e1d6c036773d4057ee",
+    "audited_at": "2026-12-14T20:51:32.397104+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:7672f1a1070bf0e5",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:sabotage",
+   "ranking": {
+    "rank": 48,
+    "score": 1.8714973875118521
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:cb5d86c96c6082b62de1b945",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:power-seeking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:power-seeking"
+   ],
+   "freshness": {
+    "audit_id": "audit:cb5d86c96c6082b62de1b945",
+    "audited_at": "2026-12-14T20:51:32.397228+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:7c35f129bc9f4005",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:power-seeking",
+   "ranking": {
+    "rank": 55,
+    "score": 1.6479184330021643
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:c3ec8c1dee8f4ccd932a2fa3",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:verbalized-evaluation-awareness",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:verbalized-evaluation-awareness"
+   ],
+   "freshness": {
+    "audit_id": "audit:c3ec8c1dee8f4ccd932a2fa3",
+    "audited_at": "2026-12-14T20:51:32.397447+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:8046d44bba71bb1e",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:closed-in-corpus"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:verbalized-evaluation-awareness",
+   "ranking": {
+    "rank": 31,
+    "score": 2.2364159848092005
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:8755b05f9973f11cb2a23d23",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:evaluation-recognition",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:evaluation-recognition"
+   ],
+   "freshness": {
+    "audit_id": "audit:8755b05f9973f11cb2a23d23",
+    "audited_at": "2026-12-14T20:51:32.397595+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:81d38baf1a94ce61",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:evaluation-recognition",
+   "ranking": {
+    "rank": 44,
+    "score": 1.9459101490553132
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:b8db26146bb4a2cd85de480d",
+    "outcome": "challenged",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "conflict:claude-3-opus|alignment-faking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:claude-3-opus",
+    "ent:alignment-faking"
+   ],
+   "freshness": {
+    "audit_id": "audit:b8db26146bb4a2cd85de480d",
+    "audited_at": "2026-12-14T20:51:32.397853+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:897ff8c02b4a046d",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:not-supported"
+    }
+   ],
+   "kind": "conflict",
+   "lifecycle": "detected",
+   "origin_engine_key": "conflict:claude-3-opus|alignment-faking",
+   "ranking": {
+    "rank": 0,
+    "score": 23.121036131511545
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'challenged' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:7c9f8f5d74996fed75b9533d",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:out-of-context-reasoning",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": false,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:out-of-context-reasoning"
+   ],
+   "freshness": {
+    "audit_id": "audit:7c9f8f5d74996fed75b9533d",
+    "audited_at": "2026-12-14T20:51:32.398046+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:8bf36fbae019aa5d",
+   "historical_non_authoritative": [],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:out-of-context-reasoning",
+   "ranking": {
+    "rank": 65,
+    "score": 1.4484941211906903
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:0c35adcf51f607b2f47bcbf5",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:training-gaming",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:training-gaming"
+   ],
+   "freshness": {
+    "audit_id": "audit:0c35adcf51f607b2f47bcbf5",
+    "audited_at": "2026-12-14T20:51:32.398204+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:8d8137972c132960",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:training-gaming",
+   "ranking": {
+    "rank": 32,
+    "score": 2.1972245773362196
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:42b12ad95ecd5514bc463bb9",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:exploration-hacking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:exploration-hacking"
+   ],
+   "freshness": {
+    "audit_id": "audit:42b12ad95ecd5514bc463bb9",
+    "audited_at": "2026-12-14T20:51:32.398339+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:8e019839507128df",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:exploration-hacking",
+   "ranking": {
+    "rank": 40,
+    "score": 2.027891769666966
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:0d50868edbc8401b32dbc51e",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:mesa-optimization",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:mesa-optimization"
+   ],
+   "freshness": {
+    "audit_id": "audit:0d50868edbc8401b32dbc51e",
+    "audited_at": "2026-12-14T20:51:32.398488+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:8fbc3ae5d4202e4d",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:mesa-optimization",
+   "ranking": {
+    "rank": 54,
+    "score": 1.7381929454288283
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:f8cb87670880b294f0b21349",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:scheming",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:scheming"
+   ],
+   "freshness": {
+    "audit_id": "audit:f8cb87670880b294f0b21349",
+    "audited_at": "2026-12-14T20:51:32.398705+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:90b9d05c9e3c9e26",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:closed-in-corpus"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:scheming",
+   "ranking": {
+    "rank": 2,
+    "score": 9.27126460309974
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:ac913bf4af49b306eb2f4a67",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:gradient-hacking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:gradient-hacking"
+   ],
+   "freshness": {
+    "audit_id": "audit:ac913bf4af49b306eb2f4a67",
+    "audited_at": "2026-12-14T20:51:32.398857+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:9aa97bd132d92271",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:gradient-hacking",
+   "ranking": {
+    "rank": 12,
+    "score": 3.621235302976726
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:249bb1b8c8921e4c3a29415a",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:early-undermining",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:early-undermining"
+   ],
+   "freshness": {
+    "audit_id": "audit:249bb1b8c8921e4c3a29415a",
+    "audited_at": "2026-12-14T20:51:32.398986+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:9d180a314d45c70d",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:early-undermining",
+   "ranking": {
+    "rank": 36,
+    "score": 2.1015829609797385
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:15edde4760b51bab4e997fb6",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:training-gaming",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:training-gaming"
+   ],
+   "freshness": {
+    "audit_id": "audit:15edde4760b51bab4e997fb6",
+    "audited_at": "2026-12-14T20:51:32.399169+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:a153dfa20d91e2e7",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:training-gaming",
+   "ranking": {
+    "rank": 35,
+    "score": 2.1093355942427707
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:2c166667a0131e1010cd16c5",
+    "outcome": "challenged",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:sycophancy",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:sycophancy"
+   ],
+   "freshness": {
+    "audit_id": "audit:2c166667a0131e1010cd16c5",
+    "audited_at": "2026-12-14T20:51:32.399330+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:a419e609e05492b4",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:sycophancy",
+   "ranking": {
+    "rank": 19,
+    "score": 2.9188652235829697
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'challenged' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:99fe9486096d250c992fe1c0",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "single-source:gradient-hacking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:gradient-hacking"
+   ],
+   "freshness": {
+    "audit_id": "audit:99fe9486096d250c992fe1c0",
+    "audited_at": "2026-12-14T20:51:32.399467+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:a6efad979e8176da",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "single-source",
+   "lifecycle": "detected",
+   "origin_engine_key": "single-source:gradient-hacking",
+   "ranking": {
+    "rank": 15,
+    "score": 3.218875824868201
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:820cc418eae6f85ee24c0c23",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:pseudo-alignment",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:pseudo-alignment"
+   ],
+   "freshness": {
+    "audit_id": "audit:820cc418eae6f85ee24c0c23",
+    "audited_at": "2026-12-14T20:51:32.399614+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:aaceb954ad3ecebc",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:pseudo-alignment",
+   "ranking": {
+    "rank": 14,
+    "score": 3.280076777720161
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:316db3d8150c09f4e041520d",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:strategic-deception",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:strategic-deception"
+   ],
+   "freshness": {
+    "audit_id": "audit:316db3d8150c09f4e041520d",
+    "audited_at": "2026-12-14T20:51:32.399826+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:ac5d789f8b659dab",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:strategic-deception",
+   "ranking": {
+    "rank": 6,
+    "score": 5.3952643637963345
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:75d53c00f1f9a6aeda7da0a0",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:deceptive-behavior",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:deceptive-behavior"
+   ],
+   "freshness": {
+    "audit_id": "audit:75d53c00f1f9a6aeda7da0a0",
+    "audited_at": "2026-12-14T20:51:32.399970+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:adaee364b628cf0e",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:deceptive-behavior",
+   "ranking": {
+    "rank": 16,
+    "score": 3.2188758248682006
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:dad639c6c9780dad5f0e217b",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:pseudo-alignment",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:pseudo-alignment"
+   ],
+   "freshness": {
+    "audit_id": "audit:dad639c6c9780dad5f0e217b",
+    "audited_at": "2026-12-14T20:51:32.400139+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:ae41c89bd5c581ba",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:pseudo-alignment",
+   "ranking": {
+    "rank": 30,
+    "score": 2.2364159848092005
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:5a15da755bbb5ece2fae498c",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:rm-sycophancy",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": false,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:rm-sycophancy"
+   ],
+   "freshness": {
+    "audit_id": "audit:5a15da755bbb5ece2fae498c",
+    "audited_at": "2026-12-14T20:51:32.400298+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:afcbda13eb422cdb",
+   "historical_non_authoritative": [],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:rm-sycophancy",
+   "ranking": {
+    "rank": 60,
+    "score": 1.6125835223052496
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:e8712e83321d374b7637b4da",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "narrow-models:deceptive-behavior",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:deceptive-behavior"
+   ],
+   "freshness": {
+    "audit_id": "audit:e8712e83321d374b7637b4da",
+    "audited_at": "2026-12-14T20:51:32.400438+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:b802b5b20ac85d04",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:extraction-artifact"
+    }
+   ],
+   "kind": "narrow-models",
+   "lifecycle": "detected",
+   "origin_engine_key": "narrow-models:deceptive-behavior",
+   "ranking": {
+    "rank": 25,
+    "score": 2.4141568686511503
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:c57a1df44d5142d086273cca",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:anti-ai-lab",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:anti-ai-lab"
+   ],
+   "freshness": {
+    "audit_id": "audit:c57a1df44d5142d086273cca",
+    "audited_at": "2026-12-14T20:51:32.400594+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:bff2493bea92f29f",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:anti-ai-lab",
+   "ranking": {
+    "rank": 49,
+    "score": 1.791759469228055
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:e0281792bb686165e00666ec",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:exploration-hacking",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:exploration-hacking"
+   ],
+   "freshness": {
+    "audit_id": "audit:e0281792bb686165e00666ec",
+    "audited_at": "2026-12-14T20:51:32.400742+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:c254794d61f765a9",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:exploration-hacking",
+   "ranking": {
+    "rank": 27,
+    "score": 2.4141568686511503
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:8b044bf191a29bcf3deec27a",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:mesa-optimizer",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:mesa-optimizer"
+   ],
+   "freshness": {
+    "audit_id": "audit:8b044bf191a29bcf3deec27a",
+    "audited_at": "2026-12-14T20:51:32.400877+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:c647ef9dc21ab480",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:mesa-optimizer",
+   "ranking": {
+    "rank": 53,
+    "score": 1.7467308950110618
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:08c069a845bee9ad47c484fd",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:covert-action",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:covert-action"
+   ],
+   "freshness": {
+    "audit_id": "audit:08c069a845bee9ad47c484fd",
+    "audited_at": "2026-12-14T20:51:32.401144+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:c7083cb0685ee8da",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:closed-in-corpus"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:covert-action",
+   "ranking": {
+    "rank": 22,
+    "score": 2.7400701939510808
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:e59edbe4d011e68791fbdb0f",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:misalignment",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:misalignment"
+   ],
+   "freshness": {
+    "audit_id": "audit:e59edbe4d011e68791fbdb0f",
+    "audited_at": "2026-12-14T20:51:32.401324+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:c87d54247426881f",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:extraction-artifact"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:misalignment",
+   "ranking": {
+    "rank": 59,
+    "score": 1.6125835223052496
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:62b0325cdcd5826dcc5fdd07",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:deception",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:deception"
+   ],
+   "freshness": {
+    "audit_id": "audit:62b0325cdcd5826dcc5fdd07",
+    "audited_at": "2026-12-14T20:51:32.401506+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:ccc68eb38e48839b",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:deception",
+   "ranking": {
+    "rank": 8,
+    "score": 4.1588830833596715
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:aa3440182d4b750b72414551",
+    "outcome": "challenged",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:deception",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:deception"
+   ],
+   "freshness": {
+    "audit_id": "audit:aa3440182d4b750b72414551",
+    "audited_at": "2026-12-14T20:51:32.401698+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:cd0558ee8cc30a28",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:not-supported"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:deception",
+   "ranking": {
+    "rank": 11,
+    "score": 3.7429947750237043
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'challenged' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:bb78688916255bdff678ce68",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:deceptive-alignment",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:deceptive-alignment"
+   ],
+   "freshness": {
+    "audit_id": "audit:bb78688916255bdff678ce68",
+    "audited_at": "2026-12-14T20:51:32.401910+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:d0281d584ff8e65d",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:deceptive-alignment",
+   "ranking": {
+    "rank": 4,
+    "score": 7.311735542975967
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:46c3483c40a80371d8a37810",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:alignment-faking-reasoning",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:alignment-faking-reasoning"
+   ],
+   "freshness": {
+    "audit_id": "audit:46c3483c40a80371d8a37810",
+    "audited_at": "2026-12-14T20:51:32.402175+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:d2552bab453b5780",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:closed-in-corpus"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:alignment-faking-reasoning",
+   "ranking": {
+    "rank": 23,
+    "score": 2.696159046198592
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:67ad899f85bccc2b821af56c",
+    "outcome": "challenged",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:rm-sycophancy",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:rm-sycophancy"
+   ],
+   "freshness": {
+    "audit_id": "audit:67ad899f85bccc2b821af56c",
+    "audited_at": "2026-12-14T20:51:32.402347+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:d2a384c9672e7e37",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:rm-sycophancy",
+   "ranking": {
+    "rank": 50,
+    "score": 1.791759469228055
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'challenged' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:ef467a4b5f373cbe8c186d8d",
+    "outcome": "challenged",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:alignment-faking-reasoning",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:alignment-faking-reasoning"
+   ],
+   "freshness": {
+    "audit_id": "audit:ef467a4b5f373cbe8c186d8d",
+    "audited_at": "2026-12-14T20:51:32.402611+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:da4297583f8ccbe3",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:alignment-faking-reasoning",
+   "ranking": {
+    "rank": 18,
+    "score": 2.995732273553991
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'challenged' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:df9a0486e7de27638d17d150",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:misaligned-generalization",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:misaligned-generalization"
+   ],
+   "freshness": {
+    "audit_id": "audit:df9a0486e7de27638d17d150",
+    "audited_at": "2026-12-14T20:51:32.402783+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:dd973c05cccfd4aa",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:extraction-artifact"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:misaligned-generalization",
+   "ranking": {
+    "rank": 52,
+    "score": 1.751319134149782
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:c01b53a6d2efc4c5b84bedc8",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:early-undermining",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:early-undermining"
+   ],
+   "freshness": {
+    "audit_id": "audit:c01b53a6d2efc4c5b84bedc8",
+    "audited_at": "2026-12-14T20:51:32.402923+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:df69a2b9cb482d01",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:early-undermining",
+   "ranking": {
+    "rank": 43,
+    "score": 1.9459101490553132
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:0db53ea86f5f00aff5f96b63",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:mesa-optimization",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": false,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:mesa-optimization"
+   ],
+   "freshness": {
+    "audit_id": "audit:0db53ea86f5f00aff5f96b63",
+    "audited_at": "2026-12-14T20:51:32.403056+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:e1743413b3be41e9",
+   "historical_non_authoritative": [],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:mesa-optimization",
+   "ranking": {
+    "rank": 64,
+    "score": 1.4484941211906903
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:b3665cdff4eebe31c95a7c4f",
+    "outcome": "supported",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:goal-misgeneralization",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:goal-misgeneralization"
+   ],
+   "freshness": {
+    "audit_id": "audit:b3665cdff4eebe31c95a7c4f",
+    "audited_at": "2026-12-14T20:51:32.403188+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:e1918a1cd852d9d5",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:confirmed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:goal-misgeneralization",
+   "ranking": {
+    "rank": 37,
+    "score": 2.0794415416798357
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": null,
+    "reason": null,
+    "state": "none"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:456b341d8116fb2c84dcb13a",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:calibration",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:calibration"
+   ],
+   "freshness": {
+    "audit_id": "audit:456b341d8116fb2c84dcb13a",
+    "audited_at": "2026-12-14T20:51:32.403320+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:e31d4eb98c76c594",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:not-supported"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:calibration",
+   "ranking": {
+    "rank": 56,
+    "score": 1.6479184330021643
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:049d2321ef0cddba79955bcf",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:sycophancy",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:sycophancy"
+   ],
+   "freshness": {
+    "audit_id": "audit:049d2321ef0cddba79955bcf",
+    "audited_at": "2026-12-14T20:51:32.403473+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:e6a6558725c2dcaa",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:sycophancy",
+   "ranking": {
+    "rank": 29,
+    "score": 2.335092178866376
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:3a1ca46670606468625b698e",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-detection:deceptive-behavior",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:deceptive-behavior"
+   ],
+   "freshness": {
+    "audit_id": "audit:3a1ca46670606468625b698e",
+    "audited_at": "2026-12-14T20:51:32.403605+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:ea4000c08ae7a86c",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-detection",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-detection:deceptive-behavior",
+   "ranking": {
+    "rank": 20,
+    "score": 2.8969882423813806
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:65889a2e5ad479dcea4784f8",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "untested-claim:situational-awareness",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:situational-awareness"
+   ],
+   "freshness": {
+    "audit_id": "audit:65889a2e5ad479dcea4784f8",
+    "audited_at": "2026-12-14T20:51:32.403838+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:eba64d1284a2381e",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "untested-claim",
+   "lifecycle": "detected",
+   "origin_engine_key": "untested-claim:situational-awareness",
+   "ranking": {
+    "rank": 1,
+    "score": 21.752523315628572
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  },
+  {
+   "assessments_on_other_branches": [],
+   "audit": {
+    "audit_id": "audit:7476b539c1106bfba8c59e18",
+    "outcome": "inconclusive",
+    "version_id": 1
+   },
+   "detection": {
+    "engine_key": "no-mitigation:strategic-deception",
+    "last_detected_version": 1,
+    "status": "detected"
+   },
+   "display": {
+    "eligible": true,
+    "note": "presentation only"
+   },
+   "focus_entity_uids": [
+    "ent:strategic-deception"
+   ],
+   "freshness": {
+    "audit_id": "audit:7476b539c1106bfba8c59e18",
+    "audited_at": "2026-12-14T20:51:32.404037+00:00",
+    "audited_at_version": 1,
+    "reasons": [],
+    "status": "current"
+   },
+   "gap_id": "gap:ff573113e1986576",
+   "historical_non_authoritative": [
+    {
+     "actor": "claude-opus-5-5",
+     "basis": "ai-assisted-historical",
+     "verdict": "ai:partly-addressed"
+    }
+   ],
+   "kind": "no-mitigation",
+   "lifecycle": "detected",
+   "origin_engine_key": "no-mitigation:strategic-deception",
+   "ranking": {
+    "rank": 7,
+    "score": 4.196316727397148
+   },
+   "scientific_verdict": {
+    "assessment_id": null,
+    "verdict": "unassessed",
+    "version_id": null
+   },
+   "workflow": {
+    "actor": "rule:absence-audit@1.0.0",
+    "reason": "absence audit outcome 'inconclusive' needs human review",
+    "state": "queued"
+   }
+  }
+ ],
+ "manifest_root": "a7a9cb3985939831ca92038fba3ad7e4057834af19aeb799d877d5a1699ca6e6",
+ "version_id": 1
+}

@@ -10,7 +10,10 @@
     "preview": "vite preview",
     "test": "tsx scripts/test-compare.ts && tsx scripts/test-grounding.ts && tsx scripts/test-reveal.ts",
     "test:py": "python3 -m unittest scripts/grounding/test_pipeline.py scripts/grounding/test_overwrite_guard.py",
-    "baseline": "tsx scripts/baseline-check.ts"
+    "test:store": "python3 -m unittest discover -s researchgraph/tests -t .",
+    "baseline": "tsx scripts/baseline-check.ts",
+    "test:e2e": "npm run build && node scripts/e2e/run-all.cjs",
+    "test:all": "npm test && npm run test:py && npm run test:store && npm run baseline"
   },
   "dependencies": {
     "cytoscape": "^3.34.4",
@@ -25,6 +28,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
     "oxlint": "^1.90.0",
+    "playwright": "1.62.1",
     "tsx": "^4.23.15",
     "typescript": "~7.0.2",
     "vite": "^8.3.6"

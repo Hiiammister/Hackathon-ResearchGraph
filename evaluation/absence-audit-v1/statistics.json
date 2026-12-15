@@ -1,0 +1,83 @@
+{
+ "affected_by_extraction_limitations": 31,
+ "ai_historical_verdict_x_audit_outcome": {
+  "ai:closed-in-corpus x challenged": 1,
+  "ai:closed-in-corpus x inconclusive": 4,
+  "ai:closed-in-corpus x supported": 3,
+  "ai:confirmed x challenged": 2,
+  "ai:confirmed x inconclusive": 4,
+  "ai:confirmed x supported": 16,
+  "ai:extraction-artifact x challenged": 1,
+  "ai:extraction-artifact x inconclusive": 2,
+  "ai:extraction-artifact x supported": 1,
+  "ai:not-supported x challenged": 4,
+  "ai:not-supported x inconclusive": 2,
+  "ai:partly-addressed x challenged": 1,
+  "ai:partly-addressed x inconclusive": 14,
+  "ai:partly-addressed x supported": 5,
+  "no-ai-verdict x inconclusive": 5,
+  "no-ai-verdict x supported": 3
+ },
+ "candidates_detected": 68,
+ "checks_executed": 342,
+ "checks_not_applicable": 2,
+ "checks_not_assessable": 64,
+ "displayed_in_app": 60,
+ "gaps_audited": 68,
+ "latency_ms": {
+  "max": 43.621,
+  "median": 20.223,
+  "total": 1434.1
+ },
+ "limitation_codes": {
+  "context-structured-unavailable": 64,
+  "corpus-boundary": 68,
+  "corpus-relevant-paper-missing": 7,
+  "extraction-indirect-grounding": 11,
+  "extraction-sparse-paper": 26,
+  "identity-ambiguous-terminology": 7,
+  "identity-near-duplicate-carries-relation": 8,
+  "identity-near-duplicates": 50
+ },
+ "model_calls": 0,
+ "note": "Descriptive only. AI-assisted verdicts are not ground truth; no accuracy or false-positive reduction is claimed.",
+ "outcomes": {
+  "challenged": 9,
+  "inconclusive": 31,
+  "supported": 28
+ },
+ "outcomes_by_kind": {
+  "conflict": {
+   "challenged": 2
+  },
+  "narrow-models": {
+   "inconclusive": 2
+  },
+  "no-detection": {
+   "challenged": 2,
+   "inconclusive": 13,
+   "supported": 14
+  },
+  "no-mitigation": {
+   "challenged": 4,
+   "inconclusive": 8,
+   "supported": 8
+  },
+  "single-source": {
+   "supported": 1
+  },
+  "untested-claim": {
+   "challenged": 1,
+   "inconclusive": 8,
+   "supported": 5
+  }
+ },
+ "requiring_human_review": 40,
+ "rule": "absence-audit@1.0.0",
+ "version_id": 1,
+ "with_ambiguous_entity_identity": 14,
+ "with_direct_counterevidence": 0,
+ "with_potential_counterevidence": 7,
+ "with_related_but_insufficient_evidence": 44,
+ "with_relevant_missing_corpus_paper": 7
+}
