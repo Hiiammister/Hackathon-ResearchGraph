@@ -150,7 +150,7 @@ def main() -> int:
         "referencesChecked": sorted(k for k, pg in pages.items() if P.locate_references(pg).get("found")),
         "pipelineCitedWithoutSharedEntity": [[x["source"], x["target"]] for x in rels.get("citation_without_shared_entity", [])],
     }
-    OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
+    P.atomic_write_text(OUT, json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")  # never a partial file
     readable = sum(c["excerptKind"] == "reference-text" for c in verified + ambiguous)
     print(f"wrote {OUT.relative_to(REPO)}: {len(verified)} verified + {len(ambiguous)} ambiguous citations "
           f"({readable} with readable reference text), {len(quote_map)} quote results, {len(flags)} flags, {OUT.stat().st_size // 1024} KB")

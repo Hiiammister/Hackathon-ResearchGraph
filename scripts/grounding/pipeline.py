@@ -72,9 +72,48 @@ def load_json(p: Path, default):
         return default
 
 
-def dump_json(p: Path, data) -> None:
+def atomic_write_text(p: Path, text: str) -> None:
+    """Write via a temporary file in the same directory, then os.replace: readers see the old or the new
+    file, never a partial one, and a failure before the replace leaves the existing file untouched."""
     p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+    tmp = p.with_name(f".{p.name}.{os.getpid()}.tmp")
+    try:
+        with open(tmp, "w", encoding="utf-8") as f:
+            f.write(text)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, p)
+    finally:
+        if tmp.exists():
+            tmp.unlink()
+
+
+def dump_json(p: Path, data) -> None:
+    text = json.dumps(data, indent=2, ensure_ascii=False) + "\n"  # serialize first: a failure here writes nothing
+    atomic_write_text(p, text)
+
+
+class InputError(Exception):
+    """Invalid or missing inputs, detected before anything is written."""
+
+
+def discover_pdfs(pdf_dirs: list[str]) -> list[Path]:
+    """Validate --pdf-dir arguments and list the PDFs. Raises InputError before any file is written, so a
+    missing, mistyped or empty corpus directory can never replace committed outputs with empty results."""
+    if not pdf_dirs:
+        raise InputError("no --pdf-dir given: the pipeline needs the corpus PDFs and will not write outputs without them")
+    files: list[Path] = []
+    for d in pdf_dirs:
+        p = Path(d).expanduser()
+        if not p.exists():
+            raise InputError(f"--pdf-dir does not exist: {p}")
+        if not p.is_dir():
+            raise InputError(f"--pdf-dir is not a directory: {p}")
+        found = sorted(p.rglob("*.pdf"))  # same discovery rule as before the guard was added
+        if not found:
+            raise InputError(f"--pdf-dir contains no PDF files: {p}")
+        files += found
+    return files
 
 
 # ----------------------------------------------------------------------------- corpus metadata
@@ -765,7 +804,7 @@ def write_report(out_dir: Path, summary: dict, cites: list, pairs: list, cluster
     w("\n## Files\n")
     w("`citation_candidates.json` · `alias_candidates.json` · `relationship_candidates.json` · `quote_verification.json` · `review_queue.json` · `unresolved.json` · `run_summary.json`. "
       "Extracted PDF text is cached in `.cache/grounding/` (git-ignored) and never leaves this machine.")
-    (out_dir / "REPORT.md").write_text("\n".join(L) + "\n")
+    atomic_write_text(out_dir / "REPORT.md", "\n".join(L) + "\n")
 
 
 # ----------------------------------------------------------------------------- main
@@ -778,6 +817,14 @@ def main() -> int:
     ap.add_argument("--out", default=str(REPO / "analysis/grounding"))
     ap.add_argument("--cache", default=str(REPO / ".cache/grounding"))
     args = ap.parse_args()
+    try:
+        return run(args)
+    except InputError as e:
+        print(f"pipeline.py: refusing to run: {e}. Nothing was written.", file=sys.stderr)
+        return 2
+
+
+def run(args) -> int:
     t0 = time.time()
     out_dir, cache_dir = Path(args.out), Path(args.cache)
     stats = defaultdict(int)
@@ -792,10 +839,16 @@ def main() -> int:
     by_pdf_name = {n["source_pdf"]: pid for pid, n in graph_papers.items()}
 
     # ---- discover PDFs (dedupe by content hash; prefer the graph's own file names)
+    # Input validation happens here, before the first write (cache manifest or outputs).
+    files = discover_pdfs(args.pdf_dir)
+
+    def maps_to_graph_paper(name: str) -> bool:
+        rank = paper_from_filename(name, titles)["rank"]
+        return name in by_pdf_name or (rank is not None and any(p.startswith(f"{rank:02d}-") for p in graph_papers))
+
+    if graph_papers and not any(maps_to_graph_paper(f.name) for f in files):
+        raise InputError(f"none of the {len(files)} PDF(s) found corresponds to a paper in {args.graph} (wrong --pdf-dir?)")
     manifest = load_json(cache_dir / "manifest.json", {})
-    files = []
-    for d in args.pdf_dir:
-        files += sorted(Path(d).expanduser().rglob("*.pdf"))
     stats["pdf_files_found"] = len(files)
     by_sha: dict[str, Path] = {}
     for f in files:

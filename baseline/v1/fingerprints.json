@@ -1,0 +1,16 @@
+{
+  "_comment": "Frozen SHA-256 fingerprints of the v1 data artifacts (audit 2026-12-14, commit a29cdf9). Checked by scripts/baseline-check.ts. Change only with explicit approval.",
+  "files": {
+    "public/graph.json": "9ff895179e2fd42aa40aae6e9f427979464e2c7886ee492e844158b0c7943019",
+    "public/grounding.json": "5d082bea3acdb4ac7b51322a9f8410e0d0235ec6c5494dc29b2c3f5c1c9ee9ff",
+    "public/gap_verifications.json": "63e357d403294ee21ac28a8a8cb64751a420625306c58b2b50da5b243d1c54dd",
+    "analysis/grounding/REPORT.md": "375dc4e80b647aaabd20f9c4a0ccfc22f49ae753e6493e140b695504725ce379",
+    "analysis/grounding/alias_candidates.json": "b6dd28ba66e686684f1a94615b68431479675f8957e4d92bee397c712b641f41",
+    "analysis/grounding/citation_candidates.json": "aa775d6ccf16689d43ca8f87d28d2170a19472cf0c9a284127117a69262432b9",
+    "analysis/grounding/quote_verification.json": "ddd364de97fc1921e473b1ca60d7f8429797077adacdfbf2a72b871fb0f3d212",
+    "analysis/grounding/relationship_candidates.json": "54749ae87574a39dfad278a9d0d98ba9d4c16a31c0920e49b0eca510d1ea071e",
+    "analysis/grounding/review_queue.json": "c2bfafefba815a662073834e143d22d2fed707edfae35c9c05e8ed98ceaef16b",
+    "analysis/grounding/run_summary.json": "a181aba01142441aae5ed6e0484696c7881fc38d4390d9c4dd4de76b4227568b",
+    "analysis/grounding/unresolved.json": "235448d6c00062d397e6005028b5cedcc6aaa6345414567a7acb570965ccd04f"
+  }
+}
